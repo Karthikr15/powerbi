@@ -1,0 +1,41 @@
+ID,City,Country,Latitude,Longitude,Sales
+1,New York,USA,40.7128,-74.006,50000
+2,Los Angeles,USA,34.0522,-118.2437,51000
+3,Chicago,USA,41.8781,-87.6298,52000
+4,Toronto,Canada,43.6532,-79.3832,53000
+5,Vancouver,Canada,49.2827,-123.1207,54000
+6,Mexico City,Mexico,19.4326,-99.1332,55000
+7,London,United Kingdom,51.5074,-0.1278,56000
+8,Manchester,United Kingdom,53.4808,-2.2426,57000
+9,Paris,France,48.8566,2.3522,58000
+10,Lyon,France,45.764,4.8357,59000
+11,Berlin,Germany,52.52,13.405,60000
+12,Munich,Germany,48.1351,11.582,61000
+13,Rome,Italy,41.9028,12.4964,62000
+14,Milan,Italy,45.4642,9.19,63000
+15,Madrid,Spain,40.4168,-3.7038,64000
+16,Barcelona,Spain,41.3851,2.1734,65000
+17,Lisbon,Portugal,38.7223,-9.1393,66000
+18,Amsterdam,Netherlands,52.3676,4.9041,67000
+19,Brussels,Belgium,50.8503,4.3517,68000
+20,Zurich,Switzerland,47.3769,8.5417,69000
+21,Vienna,Austria,48.2082,16.3738,70000
+22,Stockholm,Sweden,59.3293,18.0686,71000
+23,Oslo,Norway,59.9139,10.7522,72000
+24,Copenhagen,Denmark,55.6761,12.5683,73000
+25,Helsinki,Finland,60.1699,24.9384,74000
+26,Moscow,Russia,55.7558,37.6173,75000
+27,Saint Petersburg,Russia,59.9311,30.3609,76000
+28,Beijing,China,39.9042,116.4074,77000
+29,Shanghai,China,31.2304,121.4737,78000
+30,Shenzhen,China,22.5431,114.0579,79000
+31,Tokyo,Japan,35.6895,139.6917,80000
+32,Osaka,Japan,34.6937,135.5022,81000
+33,Seoul,South Korea,37.5665,126.978,82000
+34,Busan,South Korea,35.1796,129.0756,83000
+35,Bangkok,Thailand,13.7563,100.5018,84000
+36,Hanoi,Vietnam,21.0278,105.8342,85000
+37,Ho Chi Minh City,Vietnam,10.8231,106.6297,86000
+38,Jakarta,Indonesia,-6.2088,106.8456,87000
+39,Kuala Lumpur,Malaysia,3.139,101.6869,88000
+40,Singapore,Singapore,1.3521,103.8198,89000
